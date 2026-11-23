@@ -1,4 +1,4 @@
-import { InfoButton, Logo, PlayButton, SoundToggleButton } from '../components';
+import { InfoButton, Logo, PlayButton } from '../components';
 import { HEIGHT, WIDTH } from '../constants';
 import { Scene } from '../display';
 import { SceneEvent } from '../events';
