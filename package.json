@@ -24,6 +24,7 @@
   },
   "devDependencies": {
     "@assetpack/core": "^1.7.0",
+    "@mermaid-js/mermaid-cli": "^12.2.0",
     "@types/node": "^26.6.6",
     "@types/webfontloader": "^1.6.38",
     "@vitest/coverage-istanbul": "^5.1.0",
