@@ -10,7 +10,7 @@ export class GameOverPanel extends Panel {
   private readonly _scoreText: Text;
 
   constructor() {
-    super(Assets.get('atlas_0').textures.panel_gameover);
+    super(Assets.get('ui').textures.panel_gameover);
 
     this.anchor.set(0.5);
 

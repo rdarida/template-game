@@ -2,7 +2,7 @@ import { Assets, Sprite } from 'pixi.js';
 
 export class Logo extends Sprite {
   constructor() {
-    super(Assets.get('atlas_0').textures.logo);
+    super(Assets.get('ui').textures.logo);
 
     this.anchor.set(0.5);
   }

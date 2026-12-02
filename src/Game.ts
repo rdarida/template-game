@@ -34,8 +34,8 @@ export class Game extends Application {
           name: 'default',
           assets: [
             {
-              alias: 'atlas_0',
-              src: 'atlas_0.json',
+              alias: 'ui',
+              src: 'ui.json',
               data: { tags: { tps: true } }
             },
             {

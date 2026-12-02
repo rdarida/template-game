@@ -10,7 +10,7 @@ export class InfoScene extends Scene {
   constructor() {
     super(SceneName.INFO);
 
-    const sprite = new Sprite(Assets.get('atlas_0').textures.info);
+    const sprite = new Sprite(Assets.get('ui').textures.info);
     sprite.anchor.set(0.5);
     sprite.x = Math.round(WIDTH * 0.5);
     sprite.y = Math.round(HEIGHT * 0.5);
