@@ -80,7 +80,7 @@ export class TextButton extends ButtonBase {
   private readonly _text: Text;
 
   constructor(value: number | string = '') {
-    super(Assets.get('ui').textures.button_bg);
+    super(Assets.get('atlas_0').textures.button_bg);
 
     this._text = new Text(value, { align: 'center', fontSize: 32 });
     this._text.anchor.set(0.5);

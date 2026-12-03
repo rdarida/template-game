@@ -39,6 +39,11 @@ export class Game extends Application {
               data: { tags: { tps: true } }
             },
             {
+              alias: 'atlas_0',
+              src: 'atlas_0.json',
+              data: { tags: { tps: true } }
+            },
+            {
               alias: 'Roboto Condensed Black',
               src: 'RobotoCondensed-Black.woff2'
             },
